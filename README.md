@@ -4,8 +4,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DevPdrovisky/DevPdrovisky/main/perfil-escuro.svg?v=mx241wms">
-    <img alt="DevPdrovisky@github: fundador da Vorkeza Digital, sites e cardápios digitais para negócios locais" src="https://raw.githubusercontent.com/DevPdrovisky/DevPdrovisky/main/perfil-claro.svg?v=mx241wms" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DevPdrovisky/DevPdrovisky/main/perfil-escuro.svg?v=mx3t789e">
+    <img alt="DevPdrovisky@github: fundador da Vorkeza Digital, sites e cardápios digitais para negócios locais" src="https://raw.githubusercontent.com/DevPdrovisky/DevPdrovisky/main/perfil-claro.svg?v=mx3t789e" width="100%">
   </picture>
 </p>
 
